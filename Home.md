@@ -2,8 +2,10 @@
 UHD for USRP
 	
 GNU Radio
-	From install
-	Radioconda
+
+From install
+
+Radioconda
 
 # 2. Hardware setup & check
 
